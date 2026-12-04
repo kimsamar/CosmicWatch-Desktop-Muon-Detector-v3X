@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MISSION BRIEF: OPERATION EVENT HORIZON</title>
+    <style>
+        body {
+            background-color: #555;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            font-family: "Courier New", Courier, monospace;
+        }
+        .dossier {
+            background-color: #fdfbf7;
+            width: 8.5in;
+            height: 11in;
+            padding: 0.5in 0.6in;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            position: relative;
+            box-sizing: border-box;
+            color: #1a1a1a;
+            overflow: hidden;
+        }
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 5.5rem;
+            color: rgba(255, 0, 0, 0.07);
+            font-weight: bold;
+            border: 8px solid rgba(255, 0, 0, 0.07);
+            padding: 15px;
+            z-index: 0;
+            pointer-events: none;
+            white-space: nowrap;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #000;
+            padding-bottom: 10px;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+        .header h1 {
+            font-size: 13pt;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header h2 {
+            font-size: 10pt;
+            margin: 3px 0 0 0;
+            font-weight: normal;
+        }
+        .stamp-box {
+            border: 2px solid #b30000;
+            color: #b30000;
+            display: inline-block;
+            padding: 3px 8px;
+            font-weight: bold;
+            font-size: 10pt;
+            transform: rotate(-2deg);
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+        .meta-data {
+            font-size: 9pt;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #999;
+            padding-bottom: 8px;
+            line-height: 1.4;
+            z-index: 1;
+            position: relative;
+        }
+        .section {
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+        .section-title {
+            background-color: #000;
+            color: #fff;
+            padding: 2px 5px;
+            font-weight: bold;
+            font-size: 9pt;
+            display: inline-block;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+        p {
+            font-size: 9pt;
+            line-height: 1.3;
+            margin: 0 0 6px 0;
+            text-align: justify;
+        }
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding-left: 0;
+        }
+        li {
+            font-size: 9pt;
+            line-height: 1.3;
+            margin-bottom: 8px;
+            padding-left: 10px;
+            border-left: 3px solid #ccc;
+        }
+        .closing {
+            margin-top: 10px;
+            font-size: 9pt;
+            text-align: left;
+        }
+        .footer {
+            margin-top: 8px;
+            text-align: right;
+            border-top: 1px solid #000;
+            padding-top: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .footer p {
+            margin: 2px 0;
+            font-size: 9pt;
+            text-align: right;
+        }
+        .signature {
+            font-family: "Brush Script MT", cursive;
+            font-size: 20pt;
+            color: #000080;
+            text-align: right;
+            margin-right: 10px;
+        }
+        .page-id {
+            text-align: center;
+            font-size: 7pt;
+            color: #535353;
+            margin-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        @media print {
+            body { background-color: white; padding: 0; }
+            .dossier { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="dossier">
+    <div class="watermark">TOP SECRET</div>
+
+    <div class="header">
+        <h1>Department of High Energy Physics</h1>
+        <h2>Temporal Anomalies Division</h2>
+        <div class="stamp-box">Top Secret // Eyes Only // Level 5</div>
+    </div>
+
+    <div class="meta-data">
+        <strong>DATE:</strong> 25 DECEMBER 2025<br>
+        <strong>SUBJ:</strong> OPERATION EVENT HORIZON<br>
+        <strong>REF:</strong> TAD-2025-1225-MUON<br>
+        <strong>AUTH:</strong> DR. V. HESS, DIRECTOR
+    </div>
+
+    <div class="section">
+        <div class="section-title">1.0 Situation Assessment</div>
+        <p><strong>Cosmic ray muons</strong> are born when cosmic radiation strikes the upper atmosphere. Half-life: 2.2μs. They should decay long before reaching the ground. And yet 10,000 per m² reach sea level every minute—passing through this room, this paper, you, <em>right now</em>. The only explanation is <strong>Relativistic Time Dilation</strong>. Moving at 99.97% the speed of light, time slows for them. They cheat death through the geometry of spacetime.</p>
+        <p><strong>MISSION OBJECTIVE:</strong> Your camera sensor was a thimble catching rain. This package contains a bucket. Construct <strong>THE EVENT HORIZON</strong> — a combined analog/digital detection system — to provide visual and digital confirmation of Einstein's Special Relativity.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">2.0 Personnel Dossiers</div>
+        <ul>
+            <li>
+                <strong>LEAD SCIENTIST — CODENAME: DAD</strong><br>
+                Clearance: Alpha-1. Role: Mission Originator, Principal Investigator. <em>Agency surveillance identified improvised detection attempts demonstrating sound theoretical understanding and operational tenacity. Command was impressed.</em> Assignment: Optical shielding protocol, system integration, data interpretation.
+            </li>
+            <li>
+                <strong>FIELD ENGINEER — AGENT JOHN</strong><br>
+                Clearance: Beta-Technical. Role: Primary Fabricator. Specialization: Arduino, 3D Printing, Soldering Under Pressure. <em>If the soldering fails, the mission fails.</em>
+            </li>
+            <li>
+                <strong>VISUAL ANALYTICS — AGENT JAMIE</strong><br>
+                Clearance: Beta-Visual. Role: Cloud Chamber Observation Lead, Mission Graphics. <em>Has flagged target designation "Muon" as humorous. Response classified as MORALE ENHANCEMENT. Authorized.</em>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">3.0 Asset Manifest</div>
+        <p><strong>UNIT 1: THE ANALOG VISUALIZER</strong> — Cloud Chamber (Arbor Scientific P2-7030). Supersaturated vapor environment. Muons leave visible ionization trails. <em>Designation: The Ghost Trap.</em></p>
+        <p><strong>UNIT 2: THE DIGITAL INTERCEPTOR</strong> — CosmicWatch Scintillation Counter (MIT V3). 5cm×5cm detection medium. Thousands of times more capture area. <em>Status: Disassembled. Assembly required.</em></p>
+        <p><strong>THE STACK:</strong> Position Unit 2 atop Unit 1. When the detector fires, observe the chamber for a simultaneous vapor trail. Ghost meets data. Einstein confirmed.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">4.0 Black Ops Addendum — Project Shutter Sync</div>
+        <p><em>Optional Protocol. Feasibility: Probable.</em> Modify Arduino firmware to output trigger signal upon muon detection. Connect to Lead Scientist's DSLR. Automated particle photography — the camera captures only when a muon is present. <em>Proceed after primary objectives achieved.</em></p>
+    </div>
+
+    <div class="closing">
+        <em>The universe is not what it seems. Good luck, Agents.</em>
+    </div>
+
+    <div class="footer">
+        <p>SIGNED,</p>
+        <div class="signature">V. Hess</div>
+        <p><strong>DR. V. HESS</strong><br>DIRECTOR, TEMPORAL ANOMALIES DIVISION</p>
+    </div>
+
+    <div class="page-id">
+        TOP SECRET // TAD-2025-1225-MUON // PAGE 1 OF 1
+    </div>
+
+</div>
+
+</body>
+</html>
